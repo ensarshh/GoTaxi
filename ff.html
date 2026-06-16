@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<title>Kontakt</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+}
+
+/* NAV */
+header{
+    background:#111;
+    color:white;
+    padding:15px 20px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:15px;
+    padding:0;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+/* PAGE */
+.page{
+    padding:30px 20px;
+    text-align:center;
+}
+
+/* FORM */
+.form-box{
+    max-width:550px;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+    text-align:left;
+}
+
+.form-box input,
+.form-box textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:14px;
+}
+
+.form-box button{
+    width:100%;
+    padding:12px;
+    background:#28a745;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.form-box button:hover{
+    background:#218838;
+}
+
+#msg{
+    text-align:center;
+    color:green;
+    font-weight:bold;
+    margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<h1>Autoimpex Mitrovicë</h1>
+<ul>
+<li><a href="index.html">Ballina</a></li>
+<li><a href="about.html">Rreth Nesh</a></li>
+<li><a href="cars.html">Makina</a></li>
+<li><a href="contact.html">Kontakt</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="page">
+<h2>Na Kontaktoni</h2>
+
+<div class="form-box">
+
+<form id="contactForm">
+
+<input type="text" id="emri" placeholder="Emri" required>
+
+<input type="text" id="mbiemri" placeholder="Mbiemri" required>
+
+<input type="email" id="email" placeholder="Email" required>
+
+<input type="text" id="numri" placeholder="Numri i telefonit" required>
+
+<input type="text" id="subject" placeholder="Subject" required>
+
+<textarea id="mesazhi" placeholder="Mesazhi" rows="5" required></textarea>
+
+<button type="submit">Dërgo</button>
+
+</form>
+
+<p id="msg"></p>
+
+</div>
+</section>
+
+
+
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    document.getElementById("msg").innerText =
+    "Mesazhi u dërgua me sukses!";
+
+    this.reset();
+});
+
+
+
+
+</script>
+
+</body>
+</html>

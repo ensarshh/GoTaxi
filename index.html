@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go Taxi - Shko Kudo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-top">GO</span>
+                <span class="logo-bottom">TAXI</span>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#" class="active">Ballina</a></li>
+                    <li><a href="about.html">Rreth Nesh</a></li>
+                    <li><a href="contact.html">Kontakti</a></li>
+                </ul>
+            </nav>
+            <div class="header-action">
+                <a href="tel:080050150" class="btn btn-green btn-round">Telefono Taxi</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container hero-inner">
+            <div class="hero-text">
+                <h1>SHKO KUDO ME<br>TAXI TESLA</h1>
+                <p>Udhëtoni në komoditetet dhe luks me Taxi Tesla, duke përjetuar përfitimet e teknologjisë elektrike dhe duke kontribuar për një mjedis më të pastër. Zgjidhni një mënyrë inovative dhe të qëndrueshme për të arritur destinacionin tuaj, kudo që të jeni. Me shërbimin tonë të besueshëm dhe modern, çdo udhëtim bëhet një përvojë unike dhe e kënaqshme.</p>
+                <a href="#" class="btn btn-green btn-rect">SHKO OFERTAT</a>
+            </div>
+            <div class="hero-image">
+                <img src="asets/Screenshot 2026-06-11 165058.png" alt="Tesla Hero">
+            </div>
+        </div>
+    </section>
+
+    <section class="info-section">
+        <div class="container info-container">
+            <div class="info-image">
+                <div class="image-overlay-text">Jemi aty ku<br>nuk ta merr mendja</div>
+                <img src="https://via.placeholder.com/500x350" alt="Tesla ne Male">
+            </div>
+            <div class="info-text">
+                <h2>Keni ndonjë event të rëndësishëm?</h2>
+                <p>Në ngjarjet e rëndësishme, si dasmat, përvjetorët, apo takimet e biznesit, transporti luan një rol kyç. Taxi Tesla ofron shërbime ekskluzive të transportit, duke garantuar që ju dhe të ftuarit tuaj të mbërrini në kohë dhe me stil. Makinat tona elegante dhe shoferët profesionistë do të sigurojnë që çdo detaj të jetë i përsosur.</p>
+                <a href="#" class="btn btn-black">TAXI TAXI</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-section reverse">
+        <div class="container info-container">
+            <div class="info-image">
+                <img src="https://via.placeholder.com/500x350" alt="Tesla Personalizuar">
+            </div>
+            <div class="info-text">
+                <h2>Dëshironi makinë elektrike të brendit Tesla?</h2>
+                <p>Përjetoni performancën dhe luksin e plotë të një makine elektrike. Tesla ju ofron një teknologji të përparuar dhe një përvojë ngasjeje të jashtëzakonshme. Merrni makinën tuaj tani dhe bëhuni pjesë e revolucionit të gjelbër.</p>
+                <a href="#" class="btn btn-black">TAXI TAXI</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-section">
+        <div class="container info-container">
+            <div class="info-image">
+                <div class="image-overlay-text">A ikim n'deti?<br><span style="font-size: 16px; font-weight: 400; opacity: 0.8;">Po ku po shkojmë?</span></div>
+                <img src="https://via.placeholder.com/500x350" alt="Tesla ne Deti">
+            </div>
+            <div class="info-text">
+                <h2>Taxi Tesla në itinerare të pa zakonshme!</h2>
+                <p>Nuk ka rëndësi se sa i largët apo i vështirë është destinacioni juaj, Taxi Tesla ju çon kudo. Me një autonomi të lartë dhe sistem të avancuar navigimi, ne thyejmë kufijtë e udhëtimit tradicional.</p>
+                <a href="#" class="btn btn-black">TAXI TAXI</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="app-section">
+        <div class="container">
+            <h2>MA LEHTË E KI ME APP!</h2>
+            <p class="app-subtitle">Shkarkoni aplikacionin tonë zyrtar për të rezervuar udhëtimin tuaj shpejt, lehtë dhe në çdo kohë. Disponueshëm për të gjitha platformat.</p>
+            
+            <div class="qr-container">
+                <div class="qr-box">
+                    <img src="https://via.placeholder.com/120" alt="QR iOS">
+                    <p>Shkarko Taxi Tesla App (iOS)</p>
+                </div>
+                <div class="qr-box">
+                    <img src="https://via.placeholder.com/120" alt="QR Android">
+                    <p>Shkarko Taxi Tesla App (Android)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="rent-section">
+        <div class="container">
+            <h2>TESLA RENT</h2>
+            <p class="section-desc">Mundësi renti për të gjithë ata që duan të provojnë ndjesinë e plotë të ngasjes së një Tesla për një periudhë më të gjatë.</p>
+            
+            <div class="rent-grid">
+                <div class="rent-card main-slider">
+                    <img id="slider-img" src="https://via.placeholder.com/500x350" alt="Tesla Rent 1">
+                    <button class="slider-btn prev" onclick="moveSlider(-1)">&#10094;</button>
+                    <button class="slider-btn next" onclick="moveSlider(1)">&#10095;</button>
+                </div>
+                <div class="rent-card">
+                    <img src="https://via.placeholder.com/500x350" alt="Tesla Rent 2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sales-section">
+        <div class="container">
+            <h2>MODELET E VETURAVE TESLA PËR SHITJE</h2>
+            <p class="section-desc">Zbuloni gamën tonë të modeleve Tesla të disponueshme për shitje me kushtet më të mira në treg.</p>
+            
+            <div class="sales-grid">
+                <div class="sales-item">
+                    <img src="https://via.placeholder.com/350x250" alt="Model 1">
+                    <div class="sales-overlay">TAXI JUAJ I PREFERUAR</div>
+                </div>
+                <div class="sales-item">
+                    <img src="https://via.placeholder.com/350x250" alt="Model 2">
+                    <div class="sales-overlay">Çdo rrugë e gjatë...<br>bëhet e shkurtë</div>
+                </div>
+                <div class="sales-item">
+                    <img src="https://via.placeholder.com/350x250" alt="Model 3">
+                    <div class="sales-overlay">"TESLA"<br>ku t'shkojnë sytë</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            
+            <div class="footer-col col-brand">
+                <div class="logo">
+                    <span class="logo-top">TAXI</span>
+                    <span class="logo-bottom">TESLA</span>
+                </div>
+                <h3>Na Ndjekni</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col col-links">
+                <ul>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Rezervoni një taksi</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Udhëtoni me ne</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Rreth Nesh</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Na kontaktoni</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col col-contact">
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp whatsapp-icon"></i>
+                    <span class="contact-text">+383 44 501 501</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-mobile-alt phone-icon"></i>
+                    <span class="contact-text">0800 501 50</span>
+                </div>
+            </div>
+
+            <div class="footer-col col-image">
+                <img src="https://via.placeholder.com/350x150" alt="Tesla Dashboard">
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; Copyright <strong>Taxi Tesla</strong> All Rights Reserved 2024</p>
+        </div>
+    </footer>
+
+    <a href="#" class="scroll-to-top"><i class="fas fa-arrow-up"></i></a>
+
+    <script>
+        const images = [
+            "https://via.placeholder.com/500x350/111/fff?text=Tesla+Rent+1",
+            "https://via.placeholder.com/500x350/222/fff?text=Tesla+Rent+2",
+            "https://via.placeholder.com/500x350/333/fff?text=Tesla+Rent+3"
+        ];
+        let currentIndex = 0;
+        function moveSlider(direction) {
+            currentIndex += direction;
+            if (currentIndex >= images.length) currentIndex = 0;
+            if (currentIndex < 0) currentIndex = images.length - 1;
+            const img = document.getElementById("slider-img");
+            img.style.opacity = 0.5;
+            setTimeout(() => {
+                img.src = images[currentIndex];
+                img.style.opacity = 1;
+            }, 150);
+        }
+    </script>
+</body>
+</html>

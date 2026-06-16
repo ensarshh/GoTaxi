@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: black;
+  color: white;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+  background: black;
+  color: white;
+}
+
+.hero img {
+  width: 50%;
+}
+
+button {
+  background: #6cc24a;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.section {
+  display: flex;
+  padding: 50px;
+  align-items: center;
+  gap: 30px;
+}
+
+.section img {
+  width: 50%;
+  border-radius: 10px;
+}
+
+.reverse {
+  flex-direction: row-reverse;
+}
+
+.app {
+  background: #6cc24a;
+  padding: 50px;
+  text-align: center;
+}
+
+.apps {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.qr {
+  background: white;
+  padding: 40px;
+}
+
+.gallery {
+  padding: 50px;
+  text-align: center;
+}
+
+.grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.grid img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}

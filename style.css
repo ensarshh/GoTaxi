@@ -1,0 +1,675 @@
+/* RESET & FONTS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333333;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* LOGO LOOK */
+.logo {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+.logo .logo-top {
+    font-size: 20px;
+    color: #ffffff;
+}
+.logo .logo-bottom {
+    font-size: 14px;
+    color: #ffffff;
+    opacity: 0.8;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.btn-green {
+    background-color: #72bf44;
+    color: #000000;
+}
+.btn-green:hover {
+    background-color: #5fa636;
+}
+
+.btn-black {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 12px 35px;
+    border-radius: 4px;
+}
+.btn-black:hover {
+    background-color: #222222;
+}
+
+.btn-round {
+    padding: 10px 24px;
+    border-radius: 20px;
+}
+
+.btn-rect {
+    padding: 12px 30px;
+    border-radius: 25px;
+    color: #ffffff;
+}
+
+/* HEADER / NAVBAR */
+.main-header {
+    background-color: #000000;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.nav-menu ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+.nav-menu ul li a:hover,
+.nav-menu ul li a.active {
+    color: #72bf44;
+}
+
+/* SECTION 1: HERO */
+.hero-section {
+    background-color: #000000;
+    padding: 60px 0;
+}
+.hero-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+.hero-text {
+    flex: 1;
+}
+.hero-text h1 {
+    font-size: 46px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+.hero-text p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #cccccc;
+    margin-bottom: 35px;
+}
+.hero-image {
+    flex: 1;
+}
+.hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+/* INFO SECTIONS (2, 3, 4) */
+.info-section {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+.info-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+.info-section.reverse .info-container {
+    flex-direction: row-reverse;
+}
+.info-text {
+    flex: 1;
+}
+.info-text h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #111111;
+}
+.info-text p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #666666;
+    margin-bottom: 25px;
+}
+.info-image {
+    flex: 1;
+    position: relative;
+}
+.info-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+.image-overlay-text {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+    line-height: 1.3;
+    z-index: 2;
+}
+
+/* SECTION 5: APP DOWNLOAD */
+.app-section {
+    background-color: #72bf44;
+    color: #ffffff;
+    text-align: center;
+    padding: 60px 0;
+}
+.app-section h2 {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+.app-subtitle {
+    font-size: 14px;
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    opacity: 0.95;
+}
+.qr-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.qr-box {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 20px;
+    border-radius: 8px;
+    width: 240px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+.qr-box img {
+    margin-bottom: 15px;
+}
+.qr-box p {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* SECTION 6 & 7: SLIDER & SALES */
+.rent-section, .sales-section {
+    padding: 60px 0;
+    text-align: center;
+    background-color: #ffffff;
+}
+.rent-section h2, .sales-section h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.section-desc {
+    font-size: 13px;
+    color: #777777;
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+}
+.rent-grid, .sales-grid {
+    display: flex;
+    gap: 20px;
+}
+.rent-card, .sales-item {
+    flex: 1;
+    position: relative;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.rent-card img, .sales-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* SLIDER ARROWS */
+.main-slider .slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 3px;
+    transition: background 0.2s;
+}
+.main-slider .slider-btn:hover { background-color: rgba(0,0,0,0.8); }
+.prev { left: 15px; }
+.next { right: 15px; }
+
+/* SALES OVERLAY */
+.sales-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.85));
+    color: #ffffff;
+    padding: 40px 20px 20px 20px;
+    font-weight: 700;
+    font-size: 16px;
+    text-align: left;
+}
+
+/* MAIN FOOTER */
+.main-footer {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 60px 0 20px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding-bottom: 40px;
+}
+.footer-col { flex: 1; }
+.col-brand .logo { margin-bottom: 20px; }
+.col-brand h3 { font-size: 15px; margin-bottom: 15px; }
+.social-icons { display: flex; gap: 15px; }
+.social-icons a { color: #ffffff; font-size: 16px; transition: color 0.2s; }
+.social-icons a:hover { color: #72bf44; }
+
+.col-links ul { list-style: none; }
+.col-links ul li { margin-bottom: 12px; }
+.col-links ul li a { color: #ffffff; text-decoration: none; font-size: 14px; display: flex; align-items: center; gap: 8px; }
+.col-links ul li a i { font-size: 11px; color: #72bf44; }
+
+.col-contact { display: flex; flex-direction: column; gap: 15px; }
+.contact-item { display: flex; align-items: center; gap: 10px; }
+.whatsapp-icon { color: #25D366; }
+.phone-icon { color: #72bf44; }
+.contact-text { font-size: 14px; font-weight: 500; }
+
+.col-image img { width: 100%; max-width: 280px; height: auto; border-radius: 6px; margin-left: auto; display: block; }
+
+.footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.05); padding-top: 20px; text-align: center; }
+.footer-bottom p { font-size: 12px; color: #888888; }
+.footer-bottom p strong { color: #ffffff; }
+
+/* FLOATING SCROLL BUTTON */
+.scroll-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #72bf44;
+    color: #000000;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    z-index: 999;
+}
+
+/* RESPONSIVE (MOBILE) */
+@media (max-width: 768px) {
+    .header-container, .hero-inner, .info-container, .rent-grid, .sales-grid, .footer-grid {
+        flex-direction: column !important;
+        text-align: center;
+    }
+    .info-section.reverse .info-container { flex-direction: column !important; }
+    .hero-text h1 { font-size: 32px; }
+    .nav-menu ul { gap: 15px; margin: 15px 0; }
+    .col-image img { margin: 0 auto; }
+    .col-links ul li a, .contact-item { justify-content: center; }
+}
+
+
+/* /about css */
+
+
+/* ABOUT HERO SECTION (Seksioni i parë i bardhë me Operatoren) */
+.about-hero {
+    background-color: #ffffff;
+    padding: 60px 0;
+    color: #111111;
+}
+
+.about-hero-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.about-hero-text {
+    flex: 1;
+}
+
+.about-hero-text h2 {
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #555555;
+    margin-bottom: 10px;
+}
+
+.about-hero-text h1 {
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+.about-hero-text p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555555;
+    margin-bottom: 20px;
+}
+
+.btn-readmore {
+    font-size: 13px;
+    font-weight: 700;
+    color: #000000;
+    text-decoration: none;
+}
+
+.about-hero-image {
+    flex: 1;
+}
+
+.about-hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+/* EKIPI YNË SECTION (Seksioni me sfond të kaltër/gri të hapur) */
+.team-section {
+    background-color: #f4f7f6;
+    padding: 60px 0;
+    color: #111111;
+}
+
+.team-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    flex-direction: row-reverse; /* Fotoja djathtas, teksti majtas */
+}
+
+.team-text {
+    flex: 1;
+}
+
+.team-text h1 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.team-text p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #444444;
+    margin-bottom: 25px;
+}
+
+.team-image {
+    flex: 1;
+}
+
+.team-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+/* BRAND DIVIDER BAR (Bari i zi i menusë në mes të faqes) */
+.brand-divider-bar {
+    background-color: #000000;
+    padding: 15px 0;
+}
+
+.divider-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.divider-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.divider-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.divider-links a.active {
+    color: #72bf44;
+}
+
+.divider-btn-mock {
+    background-color: #72bf44;
+    color: #000000;
+    padding: 6px 15px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* BADGES MBI IMAZHET E REJA */
+.image-overlay-badge {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background-color: rgba(0, 0, 0, 0.75);
+    color: #ffffff;
+    padding: 15px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 4px;
+    line-height: 1.4;
+}
+
+.image-overlay-badge .highlight {
+    color: #72bf44;
+    font-size: 18px;
+}
+
+.vertical-badge {
+    top: 20px;
+    bottom: auto;
+    max-width: 250px;
+}
+
+.rent-overlay-text {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 16px;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.8);
+}
+
+/* RESPONSIVE PËR FAQEN ABOUT */
+@media (max-width: 768px) {
+    .about-hero-inner, .team-inner, .divider-inner {
+        flex-direction: column !important;
+        text-align: center;
+    }
+    .divider-links {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 15px;
+    }
+}
+
+
+/* CONTACT SECTION LAYOUT */
+.contact-section {
+    background-color: #ffffff;
+    padding: 60px 0;
+    color: #111111;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.contact-info-side {
+    flex: 1;
+}
+
+.contact-info-side h2 {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 30px;
+    color: #111111;
+}
+
+.contact-main-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+}
+
+/* CONTACT FORM SIDE */
+.contact-form-side {
+    flex: 1;
+    background-color: #f9f9f9;
+    padding: 30px;
+    border: 1px solid #72bf44; /* Vija e hollë e gjelbër rreth formës si në foto */
+    border-radius: 4px;
+}
+
+.taxi-contact-form .form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.taxi-contact-form .form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.taxi-contact-form .form-row .form-group {
+    flex: 1;
+}
+
+.taxi-contact-form label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #555555;
+    margin-bottom: 6px;
+}
+
+.taxi-contact-form input[type="text"],
+.taxi-contact-form input[type="email"],
+.taxi-contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    transition: border-color 0.3s;
+}
+
+.taxi-contact-form input:focus,
+.taxi-contact-form textarea:focus {
+    outline: none;
+    border-color: #72bf44;
+}
+
+/* SUBMIT BUTTON Inside Form */
+.btn-submit-green {
+    background-color: #72bf44;
+    color: #ffffff;
+    border: none;
+    padding: 12px 30px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-submit-green:hover {
+    background-color: #5fa636;
+}
+
+/* RESPONSIVE DESIGN PËR CELULARË */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+    }
+    .taxi-contact-form .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    .contact-form-side {
+        padding: 20px;
+        width: 100%;
+    }
+}

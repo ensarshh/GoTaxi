@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakti - Go Taxi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-top">TAXI</span>
+                <span class="logo-bottom">TESLA</span>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">Ballina</a></li>
+                    <li><a href="about.html">Rreth Nesh</a></li>
+                    <li><a href="contact.html" class="active">Kontakti</a></li>
+                </ul>
+            </nav>
+            <div class="header-action">
+                <a href="tel:080050150" class="btn btn-green btn-round">Telefono Taxi</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="contact-section">
+        <div class="container contact-container">
+            
+            <div class="contact-info-side">
+                <h2>Pyetje rreth Taxi Tesla për biznes? Ne jemi të këtu të ju ndihmojmë.</h2>
+                <div class="contact-main-image">
+                    <img src="https://via.placeholder.com/550x380" alt="Taxi Tesla Biznes">
+                </div>
+            </div>
+
+            <div class="contact-form-side">
+                <form action="#" method="POST" class="taxi-contact-form">
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="emri">Emri</label>
+                            <input type="text" id="emri" name="emri" placeholder="Emri" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mbiemri">Mbiemri</label>
+                            <input type="text" id="mbiemri" name="mbiemri" placeholder="Mbiemri" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="numer">Numeri</label>
+                        <input type="text" id="numer" name="numer" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit-green">Dërgo!</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="rent-section">
+        <div class="container">
+            <h2>TESLA RENT</h2>
+            <p class="section-desc">Merrni me qira një makinë Tesla dhe përjetoni lirinë e udhëtimit me teknologjinë më të avancuar. Zgjidhni nga një gamë e gjerë modelesh për të përmbushur çdo nevojë tuajën, duke shijuar komoditetin, stilin dhe performancën e jashtëzakonshme në çdo rrugëtim.</p>
+            
+            <div class="rent-grid">
+                <div class="rent-card main-slider">
+                    <img id="slider-img" src="https://via.placeholder.com/500x350" alt="Tesla Rent 1">
+                    <button class="slider-btn prev" onclick="moveSlider(-1)">&#10094;</button>
+                    <button class="slider-btn next" onclick="moveSlider(1)">&#10095;</button>
+                </div>
+                <div class="rent-card">
+                    <img src="https://via.placeholder.com/500x350" alt="Tesla Rent 2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            
+            <div class="footer-col col-brand">
+                <div class="logo">
+                    <span class="logo-top">TAXI</span>
+                    <span class="logo-bottom">TESLA</span>
+                </div>
+                <h3>Na Ndjekni</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col col-links">
+                <ul>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Rezervoni një taksi</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Udhëtoni me ne</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Rreth Nesh</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Na kontaktoni</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col col-links">
+                <ul>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Mbështetje</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Karriera</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i> Qendra Mediale</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col col-contact">
+                <div class="contact-item">
+                    <i class="fab fa-whatsapp whatsapp-icon"></i>
+                    <span class="contact-text">+383 44 501 501</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-mobile-alt phone-icon"></i>
+                    <span class="contact-text">0800 501 50</span>
+                </div>
+            </div>
+
+            <div class="footer-col col-image">
+                <img src="https://via.placeholder.com/350x150" alt="Tesla Dashboard">
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; Copyright <strong>Taxi Tesla</strong> All Rights Reserved 2024</p>
+        </div>
+    </footer>
+
+    <a href="#" class="scroll-to-top"><i class="fas fa-arrow-up"></i></a>
+
+    <script>
+        const images = [
+            "https://via.placeholder.com/500x350/111/fff?text=Tesla+Rent+1",
+            "https://via.placeholder.com/500x350/222/fff?text=Tesla+Rent+2"
+        ];
+        let currentIndex = 0;
+        function moveSlider(direction) {
+            currentIndex += direction;
+            if (currentIndex >= images.length) currentIndex = 0;
+            if (currentIndex < 0) currentIndex = images.length - 1;
+            const img = document.getElementById("slider-img");
+            img.src = images[currentIndex];
+        }
+    </script>
+</body>
+</html>
